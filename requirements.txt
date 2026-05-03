@@ -1,0 +1,9 @@
+streamlit
+tensorflow
+numpy
+pillow
+opencv-python
+pandas
+plotly
+folium
+streamlit-folium
